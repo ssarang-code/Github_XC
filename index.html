@@ -4,8 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .kotak {
+            display: flex;
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            font-size: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            display: flex;
+            width: 500px;
+            height: 100vh;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
 </head>
 <body>
-    <h1>coba </h1>
+    <h1>Tic Tac Toe</h1>
+    <div class="container">
+        <div style="background-color: azure;" class="kotak">Kotak 1</div>
+        <div style="background-color: azure;" class="kotak">Kotak 2</div>
+        <div style="background-color: azure;" class="kotak">Kotak 3</div>
+        <div style="background-color: aliceblue;" class="kotak">Kotak 4</div>
+        <div style="background-color: aliceblue;" class="kotak">Kotak 5</div>
+        <div style="background-color: aliceblue;" class="kotak">Kotak 6</div>
+        <div style="background-color: rgb(247, 214, 219);" class="kotak">Kotak 7</div>
+        <div style="background-color: rgb(247, 214, 219);" class="kotak">Kotak 8</div>
+        <div style="background-color: rgb(247, 214, 219);" class="kotak">Kotak 9</div>
+    </div>
 </body>
 </html>
